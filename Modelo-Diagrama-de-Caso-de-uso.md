@@ -1,1 +1,1 @@
-(https://i.postimg.cc/FFjXbtcs/proyectob-UC.png)
+![](https://i.postimg.cc/FFjXbtcs/proyectob-UC.png)

@@ -2,5 +2,5 @@
 2. [Descripción del proyecto de arquitectura de aplicaciones](https://github.com/lajaramillo5/Proyecto_Parking_Patrones_disenioo/wiki/1.-Descripción-del-proyecto-de-arquitectura-de-aplicaciones)
 3. [Identificación de Requerimientos del Proyecto](https://github.com/lajaramillo5/Proyecto_Parking_Patrones_disenioo/wiki/2.-Identificación-de-Requerimientos-del-Proyecto)
 4. [Especificación de Caso de Usos](https://github.com/lajaramillo5/Proyecto_Parking_Patrones_disenioo/wiki/3.-Especificación-de-Caso-de-Usos)
-5. [Modelo de vistas de arquitectura](https://github.com/lajaramillo5/Proyecto_Parking_Patrones_disenioo/wiki/3.-Modelo-de-vistas-de-arquitectura)
-6. [Vista de Desarrollo](https://github.com/lajaramillo5/Proyecto_Parking_Patrones_disenioo/wiki/4.-Vista-de-Desarrollo)
+5. [Vista de Componentes](https://github.com/lajaramillo5/Proyecto_Parking_Patrones_disenioo/wiki/4.-Vista-de-Componentes)
+6. [Modelo de vistas de arquitectura](https://github.com/lajaramillo5/Proyecto_Parking_Patrones_disenioo/wiki/5.-Modelo-de-vistas-de-arquitectura)
